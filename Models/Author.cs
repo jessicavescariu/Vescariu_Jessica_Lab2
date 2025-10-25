@@ -17,5 +17,7 @@ namespace Vescariu_Jessica_Lab2.Models
         {
             get; set;
         }
+        public string FullName => FirstName + " " + LastName;
+
     }
 }
