@@ -81,5 +81,6 @@ namespace Vescariu_Jessica_Lab2.Pages.Books
             PopulateAssignedCategoryData(_context, bookToUpdate);
             return Page();
         }
+
     }
 }
