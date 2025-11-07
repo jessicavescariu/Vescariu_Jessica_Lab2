@@ -22,6 +22,7 @@ namespace Vescariu_Jessica_Lab2.Models
      //navigation property
         public int? AuthorID { get; set; }
         public Author? Author { get; set; }
+        public ICollection<Borrowing>? Borrowings { get; set; }
         public ICollection<BookCategory>? BookCategories { get; set; }
     }
 }
