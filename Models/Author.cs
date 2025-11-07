@@ -11,11 +11,21 @@ namespace Vescariu_Jessica_Lab2.Models
 
         [Display(Name = "Last Name")]
         public string LastName { get; set; } = string.Empty;
+        [Display(Name = "Full Name")]
+        public string FullName
+        {
+            get
+            {
+                return FirstName + " " + LastName;
+            }
+        }
 
         // Relație: un author poate avea multe cărți
         public ICollection<Book>? Books
         {
             get; set;
         }
+        public string FullName => FirstName + " " + LastName;
+
     }
 }

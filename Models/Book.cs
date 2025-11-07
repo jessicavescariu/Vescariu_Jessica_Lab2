@@ -9,9 +9,9 @@ namespace Vescariu_Jessica_Lab2.Models
         public int ID { get; set; }
         [Display(Name = "Book Title")]
         public string Title { get; set; }
-        public string AuthorName { get; set; } = string.Empty;
-        public string Author { get; set; }
-        public string? AuthorTemporary { get; set; }
+      //  public string AuthorName { get; set; } = string.Empty;
+      //  public string Author { get; set; }
+       // public string? AuthorTemporary { get; set; }
         [Column(TypeName = "decimal(6,2)")]
         public string Price { get; set; }
 
@@ -20,8 +20,10 @@ namespace Vescariu_Jessica_Lab2.Models
         public int? PublisherID { get; set; }
         public Publisher? Publisher { get; set; }
      //navigation property
-    public int AuthorID { get; set; }
-        public Author? Authors { get; set; }
+        public int? AuthorID { get; set; }
+        public Author? Author { get; set; }
+        public ICollection<Borrowing>? Borrowings { get; set; }
+        public ICollection<BookCategory>? BookCategories { get; set; }
     }
 }
 

@@ -12,7 +12,7 @@ namespace Vescariu_Jessica_Lab2.Models
         public int Id { get; set; }
         [Display(Name = "Publisher Name")]
         public string? PublisherName { get; set; }
-        public ICollection<Book> Books { get; set; } //navigation property
+        public ICollection<Book>? Books { get; set; } //navigation property
 
     }
 }
