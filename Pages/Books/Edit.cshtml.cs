@@ -8,6 +8,7 @@ using System.Threading.Tasks;
 
 namespace Vescariu_Jessica_Lab2.Pages.Books
 {
+    [Authorize(Roles = "Admin")]
     public class EditModel : BookCategoriesPageModel
     {
         private readonly Vescariu_Jessica_Lab2Context _context;

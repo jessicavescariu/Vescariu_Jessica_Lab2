@@ -10,6 +10,7 @@ using Vescariu_Jessica_Lab2.Models;
 
 namespace Vescariu_Jessica_Lab2.Pages.Books
 {
+    [Authorize(Roles = "Admin")]
     public class DeleteModel : PageModel
     {
         private readonly Vescariu_Jessica_Lab2.Data.Vescariu_Jessica_Lab2Context _context;
